@@ -1,0 +1,9 @@
+,coefficient
+Glucose,1.0238
+BMI,0.5988
+Pregnancies,0.3206
+DiabetesPedigreeFunction,0.2557
+Age,0.1891
+SkinThickness,0.059
+BloodPressure,0.0174
+Insulin,0.0162

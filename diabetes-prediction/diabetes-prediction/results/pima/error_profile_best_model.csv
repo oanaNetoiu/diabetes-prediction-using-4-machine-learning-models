@@ -1,0 +1,5 @@
+group,Glucose,BMI,Age,Pregnancies,Insulin,DiabetesPedigreeFunction,count
+TP (caught),152.72,36.61,39.22,5.61,262.56,0.59,36
+FN (missed),114.56,31.41,30.5,4.61,136.6,0.46,18
+FP (false alarm),142.04,36.5,38.04,5.44,277.77,0.44,27
+TN (correct no),100.19,29.15,28.14,2.41,124.72,0.38,73

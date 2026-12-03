@@ -1,0 +1,58 @@
+{
+  "dataset": "pima",
+  "data_info": {
+    "rows": 768,
+    "features": 8,
+    "zeros_treated_as_missing": {
+      "Glucose": 5,
+      "BloodPressure": 35,
+      "SkinThickness": 227,
+      "Insulin": 374,
+      "BMI": 11
+    },
+    "positive_rate": 0.3489583333333333,
+    "train_rows": 614,
+    "test_rows": 154
+  },
+  "best_model": "Logistic Regression",
+  "baseline_always_no": {
+    "accuracy_always_no": 0.6493506493506493,
+    "recall_always_no": 0.0
+  },
+  "best_params": {
+    "Logistic Regression": {
+      "C": 0.1
+    },
+    "Naive Bayes": {
+      "var_smoothing": 1e-06
+    },
+    "Decision Tree": {
+      "criterion": "gini",
+      "max_depth": 3,
+      "min_samples_leaf": 20
+    },
+    "Random Forest": {
+      "max_depth": 5,
+      "max_features": 0.5,
+      "min_samples_leaf": 10
+    }
+  },
+  "error_overlap": {
+    "test_size": 154,
+    "wrong_by_all_models": 26,
+    "wrong_by_none": 87,
+    "missed_positives_by_all_models": 7,
+    "positives_total": 54
+  },
+  "top_features_avg_permutation": {
+    "Glucose": 0.1212,
+    "BMI": 0.0507,
+    "Age": 0.0159,
+    "Pregnancies": 0.0119,
+    "DiabetesPedigreeFunction": 0.0096,
+    "Insulin": 0.007,
+    "SkinThickness": 0.0033,
+    "BloodPressure": -0.0011
+  },
+  "runtime_seconds": 76
+}

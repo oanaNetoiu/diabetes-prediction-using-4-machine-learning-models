@@ -1,0 +1,58 @@
+{
+  "dataset": "brfss",
+  "data_info": {
+    "rows": 253680,
+    "features": 21,
+    "duplicate_rows": 23899,
+    "class_counts_3": {
+      "0.0": 213703,
+      "1.0": 4631,
+      "2.0": 35346
+    },
+    "positive_rate": 0.15758830022075054,
+    "fast_mode_rows": 30000,
+    "train_rows": 24000,
+    "test_rows": 6000
+  },
+  "best_model": "Random Forest",
+  "baseline_always_no": {
+    "accuracy_always_no": 0.8456666666666667,
+    "recall_always_no": 0.0
+  },
+  "best_params": {
+    "Logistic Regression": {
+      "C": 0.01
+    },
+    "Naive Bayes": {
+      "var_smoothing": 0.001
+    },
+    "Decision Tree": {
+      "criterion": "gini",
+      "max_depth": 6,
+      "min_samples_leaf": 200
+    },
+    "Random Forest": {
+      "max_depth": 10,
+      "max_features": "sqrt",
+      "min_samples_leaf": 5
+    }
+  },
+  "error_overlap": {
+    "test_size": 6000,
+    "wrong_by_all_models": 941,
+    "wrong_by_none": 3567,
+    "missed_positives_by_all_models": 128,
+    "positives_total": 926
+  },
+  "top_features_avg_permutation": {
+    "GenHlth": 0.0515,
+    "HighBP": 0.0255,
+    "BMI": 0.025,
+    "Age": 0.0208,
+    "HighChol": 0.0161,
+    "Income": 0.0029,
+    "HvyAlcoholConsump": 0.0025,
+    "CholCheck": 0.0021
+  },
+  "runtime_seconds": 98
+}
