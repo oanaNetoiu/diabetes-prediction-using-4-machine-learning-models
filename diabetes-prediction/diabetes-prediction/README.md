@@ -27,18 +27,6 @@ diabetes-prediction/
 
 ```
 
-## How to run it (VS Code)
-
-1. Open the `diabetes-prediction` folder in VS Code (**File → Open Folder**).
-2. Open a terminal (**Terminal → New Terminal**) and create a virtual environment:
-   - Windows: `python -m venv .venv` then `.venv\Scripts\activate`
-   - macOS/Linux: `python3 -m venv .venv` then `source .venv/bin/activate`
-3. Choose the interpreter: **Ctrl+Shift+P → Python: Select Interpreter → .venv**.
-4. Install the libraries: `pip install -r requirements.txt`
-5. Quick test (about 1–2 min): `python main.py --fast`
-6. Full run: `python main.py` (BRFSS takes about 10–20 min, depending on your CPU; Pima takes under a minute)
-   - Only one dataset: `python main.py --dataset brfss` or `python main.py --dataset pima`
-
 ## Pipeline (what the code does)
 
 1. **Load and clean.** BRFSS has no missing values. Its target is built from the 3-class
